@@ -77,8 +77,6 @@
 
 ![](https://github-readme-streak-stats.herokuapp.com/?user=Vishal2264613&theme=dark&hide_border=false)
 
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Vishal2264613&theme=dark&hide_border=false&layout=compact)
-
 ---
 
 ## 🏆 GitHub Trophies
